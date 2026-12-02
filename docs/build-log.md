@@ -15161,3 +15161,14 @@ The full record, every decision and every gap: `PROGRESS.md` there.
   and `header.png` kept), two unused task files, and the build captures
   and simulator build products under `build/` (the store archive and IPA
   of build 8 kept until the release).
+
+## 2026-11-24 (1.5.0 approved and released)
+
+- **[Released]** App Review approved 1.5.0 (build 8) on 2026-11-24; the
+  owner released it the same day (manual release). 1.5.0 is live on the
+  App Store. Recorded on 2026-11-26 from the owner's report.
+  `product.yaml`: `versions.live: 1.5.0`, `in_review` empty, on his word.
+- **[Next]** The proxy's Anthropic API key expires at the end of December
+  2026 and must be renewed. `build/ios/archive` and `build/ios/ipa` of
+  build 8 are no longer needed.
+
